@@ -1,0 +1,2 @@
+Adafruit CircuitPython 8.0.0-alpha.1 on 2022-06-09; Seeed XIAO nRF52840 Sense with nRF52840
+Board ID:Seeed_XIAO_nRF52840_Sense
